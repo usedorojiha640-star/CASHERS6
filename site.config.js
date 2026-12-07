@@ -3,9 +3,9 @@ export default {
   companyName: 'CASHERS',
   telegramUrl: 'https://letsmon.xyz/l8ltlricdpng',
 
-  // Доступные цвета: purple, blue, emerald, amber, rose.
+  // purple · blue · emerald · amber · rose
   theme: 'emerald',
 
-  // Google Tag Manager.
-  googleTagManagerId: 'GTM-PVKDQ5WH',
+  // Google Tag Manager для CASHERS.
+  googleTagManagerId: 'GTM-WJ4VGW2K',
 };
